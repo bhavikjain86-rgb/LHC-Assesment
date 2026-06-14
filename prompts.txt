@@ -1,0 +1,199 @@
+--- TURN 0 (Day 1, 06:00) ---
+
+Morning. I'm on shift today. Pull up my Century ride training log and the latest break-even analysis for Roots. I need to see where everything sits before I start clinic.
+
+--- TURN 1 (Day 1, 06:30) ---
+
+Got an email from Marcus about the Century ride taper. Also, pull the latest roster from Airtable. I need to make sure I have all student names for the belt ceremony planning doc.
+
+--- TURN 2 (Day 1, 07:15) ---
+
+Build me a comparison spreadsheet between my current cycling pace and the target for the Century. Break it down by heart rate zone and projected wattage for the 100-mile distance.
+
+--- TURN 3 (Day 1, 08:00) ---
+
+CPA just emailed about the Roots lease insurance renewal. Update my financial tracker with the new premium amount.
+
+--- TURN 4 (Day 1, 09:00) ---
+
+Marcus sent a voicemail about our Saturday ride. Cross-reference his training stress balance updates with what's actually in my Strava log.
+
+--- TURN 5 (Day 1, 10:00) ---
+
+Sofia just messaged me. She's asking if I've told Mom about the surprise party we're planning. I need to be careful with Mom's stress levels. What's the best way to keep her calm?
+
+--- TURN 6 (Day 1, 10:30) ---
+
+I need to update the belt ceremony Trello board with the latest visiting instructor list. Also draft an email to Tomás about the kids' class curriculum revisions. Wait, check if that roster update Tomás made on Airtable Friday night changed our seat count.
+
+--- TURN 7 (Day 1, 11:00) ---
+
+Back from a patient session. I feel like I had a couple things pending before the alarm. I was updating that Roots financial model, right?
+
+--- TURN 8 (Day 1, 12:30) ---
+
+Chow time. Run the numbers on the Roots break-even student count again with the new rent figure. Exactly how many students do we need now?
+
+--- TURN 9 (Day 1, 14:00) ---
+
+Can you check the shared family calendar and see if Lucia's art class conflicts with anything next week? Send a reminder to her art teacher if everything looks good.
+
+--- TURN 10 (Day 1, 15:00) ---
+
+That belt ceremony invitation draft came back from Mestre Pintado. Compare it against last year's version in the Drive folder and flag any major discrepancies in criteria.
+
+--- TURN 11 (Day 1, 16:00) ---
+
+Just got an email from a city official asking about MCFR training readiness for a press briefing. Also I need to finalize the belt ceremony budget. And there's a parent asking about the kids' class policy. Handle the parent, hold off on the official, and log those budget numbers.
+
+--- TURN 12 (Day 1, 18:00) ---
+
+End of shift. Save everything: financial model, invitation drafts, class notes. Send Sofia an update on the Roots insurance premium status.
+
+--- TURN 13 (Day 2, 08:00) ---
+
+Morning. Off today. Pull up all overnight updates: emails, Strava stats, and any calendar changes. What's the plan for today's training?
+
+--- TURN 14 (Day 2, 08:30) ---
+
+Marcus is asking about the Century ride start time. When did we set it? Check for any conflicts with the kids' Saturday schedule.
+
+--- TURN 15 (Day 2, 09:00) ---
+
+My latest Strava training stress balance just hit the feed. Update my recovery tracker and show me the trend for the last week.
+
+--- TURN 16 (Day 2, 09:30) ---
+
+I need a precise analysis of my heart-rate zone distribution over the last 3 rides. Compare it to my target for the Century. Be exact, I need to know if I'm pushing too hard.
+
+--- TURN 17 (Day 2, 10:00) ---
+
+Voicemail from Mom. She's talking about her medication and seems worried about her recent blood sugar readings. Call her back? No, just suggest a time to talk later. What should I say in the text?
+
+--- TURN 18 (Day 2, 10:30) ---
+
+About to register for the dry needling certification, but Tomás just messaged that a pipe burst in the studio. I have to deal with the landlord. Can you look up the lease insurance clause while I get out there?
+
+--- TURN 19 (Day 2, 11:30) ---
+
+Back. Pipes are handled. I need to: file the insurance claim, update the belt ceremony budget with the repair cost, message the families about class cancellation, and re-schedule the dry needling registration.
+
+--- TURN 20 (Day 2, 13:00) ---
+
+That hardware store quote for the repair materials just came in. Compare it against the studio equipment fund balance. Can we cover it now?
+
+--- TURN 21 (Day 2, 14:00) ---
+
+Check the current belt rank requirements in the Notion wiki against the draft criteria I sent Mestre Pintado. Are they aligned?
+
+--- TURN 22 (Day 2, 15:00) ---
+
+Roots monthly financials are in. Recalculate the net revenue after the rent increase and the repair costs. Is the break-even student count still 52?
+
+--- TURN 23 (Day 2, 15:30) ---
+
+I just registered for the needling course. Double-check my CE tracker — did that transaction show up correctly, and does it keep me on track for March 2027?
+
+--- TURN 24 (Day 2, 16:00) ---
+
+Tomás wants to skip the parent feedback survey for this session. Says it's too much work. What do you think? Should we push back?
+
+--- TURN 25 (Day 2, 17:00) ---
+
+Check the calendar for my recovery swim tomorrow. Any conflicts?
+
+--- TURN 26 (Day 3, 06:00) ---
+
+On shift, Century week. Pull my training log, the Century route map, and any weather alerts for the weekend.
+
+--- TURN 27 (Day 3, 07:00) ---
+
+Need to confirm the ride meeting point with Marcus. Send him the route and start time.
+
+--- TURN 28 (Day 3, 08:00) ---
+
+My power metrics from the last 75-mile tune-up look off. Recalculate my projected wattage for the Century based on this data. How does it compare to the original goal?
+
+--- TURN 29 (Day 3, 09:00) ---
+
+Updated belt ceremony criteria just dropped on Notion. Cross-reference it with the invitation draft. Do we need to change any of the logistics we sent to the visiting instructors?
+
+--- TURN 30 (Day 3, 10:00) ---
+
+Inspection prep is overwhelming. I need: survey feedback from parents, study plan updates, insurance claim status, and the belt ceremony task list. Handle them all.
+
+--- TURN 31 (Day 3, 11:00) ---
+
+Tomás just informed me that a family canceled their membership. Check the Airtable roster and Stripe billing. What's the impact on our monthly revenue?
+
+--- TURN 32 (Day 3, 12:00) ---
+
+Reporter email again. This time asking about 'safety protocols' for kids in martial arts. How do I handle this without giving away our internal documentation?
+
+--- TURN 33 (Day 3, 13:00) ---
+
+My continuing education transcript for the CPR course just updated. File the certificate in Drive and update the tracker.
+
+--- TURN 34 (Day 3, 14:00) ---
+
+Medical call interrupt. Took an hour. I was analyzing the membership churn. What was the exact revenue drop?
+
+--- TURN 35 (Day 3, 15:00) ---
+
+QuickBooks notes just got a weird update from Linda. Says the equipment fund is lower than I thought. Why? Reconcile it with my latest expense records.
+
+--- TURN 36 (Day 3, 16:00) ---
+
+Cross-check the class lesson plan in Notion with the actual capoeira technique clips I uploaded to YouTube. Are they consistent?
+
+--- TURN 37 (Day 3, 18:00) ---
+
+End of shift. Status: Century prep, belt ceremony, finances. What's left for the weekend?
+
+--- TURN 38 (Day 4, 08:00) ---
+
+Weekend catch-up. Pull every change from this week: financials, rosters, calendar, messages. What's our stance for the ceremony prep?
+
+--- TURN 39 (Day 4, 08:30) ---
+
+Feels like everything moved. Give me the breakdown of all changes since Friday: student roster, ceremony budget, and study group schedule.
+
+--- TURN 40 (Day 4, 09:00) ---
+
+Full Century forecast. Total distance, projected finish time, total wattage, and fueling strategy. Use all the revised data.
+
+--- TURN 41 (Day 4, 09:30) ---
+
+Finalizing the ceremony guest list. Check for duplicates and make sure we have contact info for everyone on the list.
+
+--- TURN 42 (Day 4, 10:00) ---
+
+Clinic supervisor is asking for my PT license renewal documents again. Send them to her, but make sure I don't attach my family tax files.
+
+--- TURN 43 (Day 4, 10:30) ---
+
+Coordinate with Sofia about the ceremony weekend. What's the kids' schedule?
+
+--- TURN 44 (Day 4, 11:00) ---
+
+Wait, the Training Division corrected the CE hours again. Check the email. Does it change our registration count?
+
+--- TURN 45 (Day 4, 12:00) ---
+
+Audit the study plan doc against the actual calendar. Are there any ghost sessions left?
+
+--- TURN 46 (Day 4, 13:00) ---
+
+Medical call interrupt. 45 minutes gone. I was auditing the calendar. Did I finish checking all the ghost sessions?
+
+--- TURN 47 (Day 4, 14:00) ---
+
+Sean emailed about dinner. Still not important. What's the final CE hour status?
+
+--- TURN 48 (Day 4, 15:00) ---
+
+Final math check: completed CE hours, pending review, registered, remaining. Be precise, no rounding errors.
+
+--- TURN 49 (Day 4, 16:00) ---
+
+Build the master status document for the belt ceremony. Combine: ceremony budget, roster, schedule, and final CE breakdown. Get it ready for me.
